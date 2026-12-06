@@ -114,23 +114,6 @@ export const projectSections: ProjectSection[] = [
         ],
       },
       {
-        name: 'Out of Sorts',
-        description:
-          "A daily word game. Eight scrambled letters, and you lose the ones you don't use.",
-        image: {
-          src: 'https://out-of-sorts.vercel.app/og.png',
-          alt: 'Eight scrambled letter tiles over a pyramid of completed words, while small ghosts float away carrying the letters G, O, N, E',
-        },
-        links: [
-          {
-            label: 'out-of-sorts.vercel.app',
-            href: 'https://out-of-sorts.vercel.app',
-            primary: true,
-          },
-          { label: 'GitHub', href: repo('out-of-sorts') },
-        ],
-      },
-      {
         name: 'The Forgetting Machine',
         description:
           'Write something down and watch it come apart. It was never stored anywhere to begin with.',
@@ -151,9 +134,26 @@ export const projectSections: ProjectSection[] = [
         ],
       },
       {
+        name: 'Out of Sorts',
+        description:
+          "A daily word game. Eight scrambled letters, and you lose the ones you don't use.",
+        image: {
+          src: 'https://out-of-sorts.vercel.app/og.png',
+          alt: 'Eight scrambled letter tiles over a pyramid of completed words, while small ghosts float away carrying the letters G, O, N, E',
+        },
+        links: [
+          {
+            label: 'out-of-sorts.vercel.app',
+            href: 'https://out-of-sorts.vercel.app',
+            primary: true,
+          },
+          { label: 'GitHub', href: repo('out-of-sorts') },
+        ],
+      },
+      {
         name: 'Last One Out',
         description:
-          "Get out of a house at night before the slasher catches you. Each room's number counts what's hiding in the rooms beside it.",
+          'Minesweeper on foot, against a slasher who moves every time you do. I drew him coming in the front door.',
         // The house and the eyes in its window are half the card, so the
         // alt is the game's own approved words for its title picture.
         image: {
