@@ -93,6 +93,15 @@ const nextConfig: NextConfig = {
         pathname: '/opengraph-image',
         search: '',
       },
+      // Last One Out's og:image carries a `?v=` hash of the file's bytes that
+      // changes every build. The static file ignores it, so the entry uses the
+      // bare path and `search` is pinned to empty, as with Contact Your Reps.
+      {
+        protocol: 'https',
+        hostname: 'playlastoneout.com',
+        pathname: '/og.png',
+        search: '',
+      },
     ],
   },
 };
