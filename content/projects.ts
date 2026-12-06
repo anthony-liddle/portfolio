@@ -1,7 +1,9 @@
 export interface ProjectLink {
   /**
    * Visible text. Live sites use their bare domain, tools use "npm"/"GitHub",
-   * and a package's hosted docs use "Storybook".
+   * a package's hosted docs use "Storybook", and an app's store listing uses
+   * "App Store". A store link sits right after the bare domain it ships
+   * beside, and the domain keeps `primary`.
    */
   label: string;
   /** Absolute URL, or a leading-slash path for an internal /writing case study. */
@@ -64,6 +66,10 @@ export const projectSections: ProjectSection[] = [
             label: 'peachofaword.com',
             href: 'https://peachofaword.com',
             primary: true,
+          },
+          {
+            label: 'App Store',
+            href: 'https://apps.apple.com/us/app/peach-of-a-word/id6799815181',
           },
           { label: 'GitHub', href: repo('peach-of-a-word') },
           { label: 'Case study', href: '/writing/peach-of-a-word' },
@@ -142,6 +148,26 @@ export const projectSections: ProjectSection[] = [
           },
           { label: 'GitHub', href: repo('forgetting-machine') },
           { label: 'Case study', href: '/writing/forgetting-machine' },
+        ],
+      },
+      {
+        name: 'Last One Out',
+        description:
+          "Get out of a house at night before the slasher catches you. Each room's number counts what's hiding in the rooms beside it.",
+        // The house and the eyes in its window are half the card, so the
+        // alt is the game's own approved words for its title picture.
+        image: {
+          src: 'https://playlastoneout.com/og.png',
+          alt: 'A house at night. Something is in the window.',
+        },
+        // One link on purpose. Both repos are private, so there is no GitHub
+        // link, and no essay yet, so no case study. Don't fill the gap.
+        links: [
+          {
+            label: 'playlastoneout.com',
+            href: 'https://playlastoneout.com',
+            primary: true,
+          },
         ],
       },
       {
