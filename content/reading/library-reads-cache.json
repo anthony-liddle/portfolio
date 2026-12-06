@@ -1150,5 +1150,78 @@
       ]
     },
     "matchQuality": "exact"
+  },
+  "title-author:7f4aa335cc43b48c": {
+    "fetchedAt": "2026-12-06",
+    "lookupKey": "title-author:7f4aa335cc43b48c",
+    "data": {
+      "olid": "OL25809537W",
+      "coverUrl": "https://covers.openlibrary.org/b/id/13756042-L.jpg",
+      "pageCount": 384,
+      "publishYear": 2023
+    },
+    "matchQuality": "fuzzy"
+  },
+  "isbn:9780593585252": {
+    "fetchedAt": "2026-12-06",
+    "lookupKey": "isbn:9780593585252",
+    "data": {},
+    "notFound": true,
+    "matchQuality": "unmatched"
+  },
+  "title-author:4c6a7b3089a9c204": {
+    "fetchedAt": "2026-12-06",
+    "lookupKey": "title-author:4c6a7b3089a9c204",
+    "data": {
+      "olid": "OL42442929W",
+      "pageCount": 304,
+      "publishYear": 2025
+    },
+    "matchQuality": "fuzzy"
+  },
+  "isbn:9781250396716": {
+    "fetchedAt": "2026-12-06",
+    "lookupKey": "isbn:9781250396716",
+    "data": {},
+    "notFound": true,
+    "matchQuality": "unmatched"
+  },
+  "title-author:22517ca4b3ebb072": {
+    "fetchedAt": "2026-12-06",
+    "lookupKey": "title-author:22517ca4b3ebb072",
+    "data": {
+      "olid": "OL28625096W",
+      "coverUrl": "https://covers.openlibrary.org/b/id/14377540-L.jpg",
+      "pageCount": 336,
+      "publishYear": 2023,
+      "format": "physical"
+    },
+    "matchQuality": "fuzzy"
+  },
+  "isbn:9780593610046": {
+    "fetchedAt": "2026-12-06",
+    "lookupKey": "isbn:9780593610046",
+    "data": {},
+    "notFound": true,
+    "matchQuality": "unmatched"
+  },
+  "title-author:4f2f41faefd96cc9": {
+    "fetchedAt": "2026-12-06",
+    "lookupKey": "title-author:4f2f41faefd96cc9",
+    "data": {
+      "olid": "OL627084W",
+      "coverUrl": "https://covers.openlibrary.org/b/id/15203201-L.jpg",
+      "pageCount": 153,
+      "publishYear": 1999,
+      "format": "physical"
+    },
+    "matchQuality": "fuzzy"
+  },
+  "isbn:9780739333211": {
+    "fetchedAt": "2026-12-06",
+    "lookupKey": "isbn:9780739333211",
+    "data": {},
+    "notFound": true,
+    "matchQuality": "unmatched"
   }
 }
