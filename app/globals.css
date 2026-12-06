@@ -1072,6 +1072,14 @@ a {
   color: var(--muted);
 }
 
+/* Each link stays whole, so a row breaks only at the separators and never
+   inside a label ("Case" / "study"). A label wider than the column would
+   overflow instead of wrapping, so check any long new domain with
+   `pnpm reflow`. */
+.made-entry__links a {
+  white-space: nowrap;
+}
+
 /* Same underline treatment as .lately-link, at full text strength so the live
    site reads as the entry's primary destination. */
 .made-link--primary {

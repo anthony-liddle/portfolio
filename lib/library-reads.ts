@@ -12,6 +12,16 @@ const EXTRAS_PATH = 'content/reading/extras.yaml';
 const CACHE_PATH = 'content/reading/library-reads-cache.json';
 
 /**
+ * Committed cache entries never expire on their own. The package's default is
+ * 180 days, which made every entry written on 2026-06-02 go stale together on
+ * 2026-11-29. Vercel and CI can't commit the rewritten cache, so from then on
+ * every build re-enriched the whole list at one request a second, and /lately
+ * ran past Next's 60-second page limit. Only entries not yet in the cache are
+ * fetched now. To pick up an Open Library correction, `bust` its lookup key.
+ */
+const CACHE_MAX_AGE_DAYS = Number.POSITIVE_INFINITY;
+
+/**
  * Warnings that mean the source itself was unusable rather than merely
  * imperfect. `getReads` reports a missing file by throwing, but reports a
  * malformed one by warning, so both routes have to be covered. Everything not
@@ -59,14 +69,16 @@ const buildTimeFetch: typeof fetch = (input, init) =>
  *
  * Warnings are logged either way: they are how a fuzzy match or an Open Library
  * miss announces itself, and the build console is the only place they surface.
- * `limit` is passed through so the package's sort and cap apply first.
+ * `limit` is passed through so the package sorts and caps the list. It caps
+ * after enriching, so every entry is still looked up, which is why a cold cache
+ * costs rate-limited lookups for the whole list rather than for three.
  */
 export async function getRecentReads(limit = 3): Promise<ReadEntry[]> {
   try {
     const result = await getReads({
       libby: { path: LIBBY_PATH },
       extras: { path: EXTRAS_PATH },
-      cache: { path: CACHE_PATH },
+      cache: { path: CACHE_PATH, maxAgeDays: CACHE_MAX_AGE_DAYS },
       userAgent: 'anthonyliddle.dev (anthony@anthonyliddle.dev)',
       limit,
       fetchImpl: buildTimeFetch,

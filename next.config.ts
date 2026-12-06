@@ -43,6 +43,16 @@ const nextConfig: NextConfig = {
         pathname: '/b/id/**',
         search: '',
       },
+      // Libby cover art, which library-reads falls back to when Open Library
+      // has no cover for a loan. The host is sharded across img1 through img3,
+      // so the subdomain is wildcarded; the path is pinned to the cover prefix.
+      // No query string, so `search` is pinned to empty.
+      {
+        protocol: 'https',
+        hostname: '*.od-cdn.com',
+        pathname: '/ImageType-100/**',
+        search: '',
+      },
       // Apple Music album artwork. The host is sharded across is1-ssl through
       // is5-ssl, so the subdomain is wildcarded; the path is pinned to the
       // image CDN prefix. No query string, so `search` is pinned to empty.
@@ -91,6 +101,15 @@ const nextConfig: NextConfig = {
         protocol: 'https',
         hostname: 'contact-your-reps.org',
         pathname: '/opengraph-image',
+        search: '',
+      },
+      // Last One Out's og:image carries a `?v=` hash of the file's bytes that
+      // changes every build. The static file ignores it, so the entry uses the
+      // bare path and `search` is pinned to empty, as with Contact Your Reps.
+      {
+        protocol: 'https',
+        hostname: 'playlastoneout.com',
+        pathname: '/og.png',
         search: '',
       },
     ],
