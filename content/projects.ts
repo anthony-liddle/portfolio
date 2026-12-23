@@ -153,20 +153,25 @@ export const projectSections: ProjectSection[] = [
       {
         name: 'Last One Out',
         description:
-          'Minesweeper on foot, against a slasher who moves every time you do. I drew him coming in the front door.',
+          "Get out of a house at night with a slasher in it. Each room's number counts what's hiding through its walls. He only moves when you move.",
         // The house and the eyes in its window are half the card, so the
         // alt is the game's own approved words for its title picture.
         image: {
           src: 'https://playlastoneout.com/og.png',
           alt: 'A house at night. Something is in the window.',
         },
-        // One link on purpose. Both repos are private, so there is no GitHub
-        // link, and no essay yet, so no case study. Don't fill the gap.
+        // Two links on purpose: the site, then its App Store listing. Both
+        // repos are still private (checked 2026-12-23), so there is no GitHub
+        // link, and no essay yet, so no case study. Don't fill the gaps.
         links: [
           {
             label: 'playlastoneout.com',
             href: 'https://playlastoneout.com',
             primary: true,
+          },
+          {
+            label: 'App Store',
+            href: 'https://apps.apple.com/us/app/last-one-out/id6839474523',
           },
         ],
       },
