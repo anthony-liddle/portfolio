@@ -153,7 +153,7 @@ export const projectSections: ProjectSection[] = [
       {
         name: 'Last One Out',
         description:
-          'Minesweeper on foot, against a slasher who moves every time you do. I drew him coming in the front door.',
+          "Get out of a house at night with a slasher in it. Each room's number counts what's hiding through its walls. He only moves when you move.",
         // The house and the eyes in its window are half the card, so the
         // alt is the game's own approved words for its title picture.
         image: {
